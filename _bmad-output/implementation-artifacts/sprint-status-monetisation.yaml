@@ -29,7 +29,7 @@
 # - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
 # - Retrospective appends its action items to action_items; the status view surfaces open ones
 generated: 09-01-2026 10:10
-last_updated: 10-28-2026 00:43  # ретро-фикс-пак: m1-5/m3-1/m3-6/m5-1 → done (f90396db, 00:43:59 UTC)
+last_updated: 12-20-2026 14:59  # перепроверка ретро 2026-12-20: m3-2/m3-4/m4-1…4 → done (05ae0873, d111fb47, f90396db); добавлены m1-7 (фикс-пак клиента денег) и m1-8 (дайджест решений)
 project: schoolquiz3.0
 project_key: NOKEY
 tracking_system: file-system
@@ -468,7 +468,7 @@ action_items:
     action: "Единый стиль громкого отказа на испорченный boxCount: кодированный INVALID_ARGUMENT
       (ad-reward-progress.js:137) против голого Error storedBoxCount (purchase-settlement.js:386)"
     owner: "dev-цикл монетизации"
-    status: open
+    status: done  # 2026-12-20: внесено 05ae0873 (28.10) — storedBoxCount бросает Error с code INVALID_ARGUMENT (purchase-settlement.js:388-396); подтверждено перепроверкой epic-m3-retro-2026-12-19.md
     ref: "_bmad-output/implementation-artifacts/epic-m3-retro-2026-10-26.md"
   - id: "epic-m3-retro-item-3-владельческие-действия-admob-play"
     epic: 3
@@ -486,7 +486,7 @@ action_items:
       сигнатура planAdRewardBox без boxCount (спека 3.2 Code Map) и потолок query
       8192 байта (спека 3.1)"
     owner: "владелец/спек-владелец"
-    status: open
+    status: done  # 2026-12-20: записи Spec Change Log внесены f90396db (28.10) — spec-m3-1:278, spec-m3-2:224; подтверждено перепроверкой epic-m3-retro-2026-12-19.md
     ref: "_bmad-output/implementation-artifacts/epic-m3-retro-2026-10-26.md"
   - id: "epic-m3-retro-item-5-квитанция-рекламной-коробки"
     epic: 3
@@ -510,7 +510,7 @@ action_items:
       выглядит «ждущей проверки» и попадёт призраком в операторскую очередь (offer-ad-review.js:83
       пускает её в решение)"
     owner: "dev-цикл (по go владельца)"
-    status: open
+    status: done  # 2026-12-20: внесено 05ae0873 (28.10) — offer-auction-settlement.js:187-193 (reviewStatus REJECTED вместе с REFUNDED), тест :191; epic-m4-retro-2026-12-19.md
     ref: "_bmad-output/implementation-artifacts/epic-m4-retro-2026-10-26.md"
   - id: "epic-m4-retro-item-2-проводной-тест-decideofferadreview"
     epic: 4
@@ -518,21 +518,21 @@ action_items:
       (economy-handler.test.js:162-163 покрывает только unauthenticated ×2 и permission-denied;
       карта index.js:4693) + заодно unauthenticated-путь fetchOffersScreen (index.js:4706-4708)"
     owner: "dev-цикл"
-    status: open
+    status: done  # 2026-12-20: внесено 05ae0873 (28.10) — economy-handler.test.js:167-187 (проводной тест) + fetchOffersScreen.run → unauthenticated; epic-m4-retro-2026-12-19.md
     ref: "_bmad-output/implementation-artifacts/epic-m4-retro-2026-10-26.md"
   - id: "epic-m4-retro-item-3-нормализовать-гейт-decideofferadreview"
     epic: 4
     action: "Нормализовать гейт decideOfferAdReview (index.js:4679) к именованной
       форме isModerator/isDeveloper, как у соседних гейтов (index.js:5235, 5383)"
     owner: "dev-цикл (косметика)"
-    status: open
+    status: done  # 2026-12-20: внесено d111fb47 (28.10) — index.js:4531-4537 именованная форма isModerator/isDeveloper; не 05ae0873 (атрибуция в spec-retro-fixpack-e1-e2-e3-e6-m.md:210 неточна); epic-m4-retro-2026-12-19.md
     ref: "_bmad-output/implementation-artifacts/epic-m4-retro-2026-10-26.md"
   - id: "epic-m4-retro-item-4-убрать-вторую-копию-storedgold"
     epic: 4
     action: "Убрать вторую копию storedGold из offer-auction-settlement.js:61 — импортировать
       из offer-auction.js:66"
     owner: "dev-цикл (косметика)"
-    status: open
+    status: done  # 2026-12-20: внесено 05ae0873 (28.10) — импорт storedGold из offer-auction.js (offer-auction-settlement.js:33); остаточная инлайн-нормализация :164-165 — spec-sync-server-retro-fixes.md F10; epic-m4-retro-2026-12-19.md
     ref: "_bmad-output/implementation-artifacts/epic-m4-retro-2026-10-26.md"
   - id: "epic-m4-retro-item-5-подтвердить-деплой-индексов-и-правил"
     epic: 4
@@ -606,3 +606,20 @@ action_items:
     owner: "tpov (владелец)"
     status: open
     ref: "_bmad-output/implementation-artifacts/epic-m5-retro-2026-10-26.md"
+  - id: "epic-m1-retro-item-7-выполнить-фикс-пак-по-перепроверке-ретро"
+    epic: 1
+    action: "Выполнить фикс-пак по перепроверке ретро 2026-12: spec-money-client-retro-fixes.md
+      (ready-for-dev) — 5 правок клиента денег: ограниченное ожидание UnsettledPurchaseSettler,
+      тест SettlementInterrupted, исход входного прохода серии, OFFLINE на resolve-пути
+      заявки, клиентский ключ покупки премиума"
+    owner: "dev-цикл монетизации"
+    status: open
+    ref: "_bmad-output/implementation-artifacts/epic-m1-retro-2026-12-19.md"
+  - id: "epic-m1-retro-item-8-ответить-по-дайджесту-решений-владельца"
+    epic: 1
+    action: "Ответить по дайджесту решений владельца 2026-12-20 (docs/agents/owner-decisions-digest-2026-12-20.md):
+      29 решений DEC-1…DEC-29, ответы — в раздел «Решения»; после ответов задачи spec-owner-decisions-retro-fixes.md
+      (draft) переносятся в ready-for-dev"
+    owner: "tpov"
+    status: open
+    ref: "docs/agents/owner-decisions-digest-2026-12-20.md"

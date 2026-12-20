@@ -29,7 +29,7 @@
 # - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
 # - Retrospective appends its action items to action_items; the status view surfaces open ones
 generated: 09-01-2026 09:31
-last_updated: 09-03-2026 16:00
+last_updated: 12-20-2026 14:59  # перепроверка ретро 2026-12-20: items 33, 42, 45, 46, 84 → done (58b19629, c5895b65/15a402d9); добавлены items 87–89 (фикс-паки сервера, клиента, verification)
 project: schoolquiz3.0 · sync
 project_key: NOKEY
 tracking_system: file-system
@@ -360,7 +360,7 @@ action_items:
       не превращается в ветвь, а два других (ники, логотипы) названы историей 1.4
       поимённо. (AC 1.4, находки 4, 16)"
     owner: "backend-dev"
-    status: open
+    status: done  # 2026-12-20: внесено 58b19629 (06.09) — FirebaseModule.kt:196-199 .namingFailures() на Nickname и Logo; epic-1-retro-2026-12-19.md
     ref: "_bmad-output/implementation-artifacts/epic-1-retro-2026-09-03.md"
   - id: "epic-1-retro-item-34-поднять-предпроверку-связи-для-покупки-н"
     epic: 1
@@ -440,7 +440,7 @@ action_items:
       эпиков. Либо сервер называет причину кодом рядом с текстом, либо разбор по подстроке
       признаётся постоянным. (находка 19)"
     owner: "tpov"
-    status: open
+    status: done  # 2026-12-20: superseded — названное место contains("No gift boxes") удалено 06.09 (c5895b65/15a402d9), компонент пользуется GiftBoxFailureReason; открытый вопрос спеки (epics-sync.md:322) — в epic-1-retro-2026-12-19.md
     ref: "_bmad-output/implementation-artifacts/epic-1-retro-2026-09-03.md"
   - id: "epic-1-retro-item-43-убрать-из-открытых-вопросов-эпика-1-пунк"
     epic: 1
@@ -464,7 +464,7 @@ action_items:
       не имеют равного identityHash», назвав в сообщении обе версии. Сегодня он покраснеет
       на паре 1/2 — вместе с пунктом 3 это и есть решение. (Н-1)"
     owner: "test-dev"
-    status: open
+    status: done  # 2026-12-20: внесено 58b19629 (06.09) — MigrationCoverageTest.kt:92 «neighbouring exported schemas do not share an identity hash»; epic-2-retro-2026-12-19.md
     ref: "_bmad-output/implementation-artifacts/epic-2-retro-2026-09-03.md"
   - id: "epic-2-retro-item-46-решить-судьбу-пары-1-json-2-json-восстан"
     epic: 2
@@ -472,7 +472,7 @@ action_items:
       версию 1 либо записать переход косметическим и вывести его из-под нового теста
       явным исключением с основанием. (Н-1)"
     owner: "tpov"
-    status: open
+    status: done  # 2026-12-20: внесено 58b19629 (06.09) — 1.json переписан: identityHash 2398d011… ≠ 7f980aef… у 2.json; epic-2-retro-2026-12-19.md
     ref: "_bmad-output/implementation-artifacts/epic-2-retro-2026-09-03.md"
   - id: "epic-2-retro-item-47-завести-подписку-на-networkmonitor-obser"
     epic: 2
@@ -785,7 +785,7 @@ action_items:
       пришедший push способен отменить ручную синхронизацию, запущенную игроком, молча
       и без следа. (находка 15)"
     owner: "tpov"
-    status: open
+    status: done  # 2026-12-20: изменено кодом — контентный ручной прогон APPEND_OR_REPLACE с записанной причиной, профильный под своим именем profile_manual_sync (WorkManagerSyncScheduler.kt:24-35, :72); epic-9-retro-2026-12-19.md
     ref: "_bmad-output/implementation-artifacts/epic-9-retro-2026-09-03.md"
   - id: "epic-9-retro-item-85-переписать-критерии-9-2-и-9-4-под-то-что"
     epic: 9
@@ -805,3 +805,30 @@ action_items:
     owner: "tpov"
     status: open
     ref: "_bmad-output/implementation-artifacts/epic-9-retro-2026-09-03.md"
+  - id: "epic-3-retro-item-87-выполнить-фикс-пак-по-перепроверке-ретро"
+    epic: 3
+    action: "Выполнить фикс-пак по перепроверке ретро 2026-12: spec-sync-server-retro-fixes.md
+      (ready-for-dev) — 11 правок functions/: резерв ключа против таймаута callable,
+      чистка mutation_keys, сюита на aborted-конфликт, пометки в модуль + cross-source
+      страж, окно вопроса — один вердикт, раннер SKIPPED, purchaseId покупки за золото"
+    owner: "backend-dev"
+    status: open
+    ref: "_bmad-output/implementation-artifacts/epic-3-retro-2026-12-19.md"
+  - id: "epic-7-retro-item-88-выполнить-фикс-пак-по-перепроверке-ретро"
+    epic: 7
+    action: "Выполнить фикс-пак по перепроверке ретро 2026-12: spec-sync-client-retro-fixes.md
+      (ready-for-dev) — 8 правок клиента синхронизации: CancellationException в OutboxSyncable,
+      возраст записи 7 → 8 суток, занятость и полнота ресинка, ветвь слива до предупреждения
+      о смене аккаунта, читатели под SyncGate, тест конверта мутации"
+    owner: "android-dev"
+    status: open
+    ref: "_bmad-output/implementation-artifacts/epic-7-retro-2026-12-19.md"
+  - id: "epic-1-retro-item-89-выполнить-фикс-пак-по-перепроверке-ретро"
+    epic: 1
+    action: "Выполнить фикс-пак по перепроверке ретро 2026-12: spec-verification-gaps-retro-fixes.md
+      (ready-for-dev) — только тесты: Robolectric-тесты AndroidNetworkMonitor (AC
+      1.2), ветви SyncError из иерархии, предел таймаута callable, строки push в одном
+      доме, граница скана SDK"
+    owner: "test-dev"
+    status: open
+    ref: "_bmad-output/implementation-artifacts/epic-1-retro-2026-12-19.md"
