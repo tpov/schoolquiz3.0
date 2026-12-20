@@ -84,7 +84,7 @@
 
 **DEC-24 — авторинг: CAP-3, OQ-10, UX-O6, каталог evidence.** 4.20 пройдена на устройстве 03.11, но стоит `blocked` (`tickets.toml:261`); 4.26 — частично (`:310`). *(Р-mvp authoring-review)*
 
-**DEC-25 — риг: CAP-20, `google-services.json`, вариант `mvpb`.** У `mvpb` нет guard'а (`apps/android-next/build.gradle.kts:115-118`); LAN-домен остался в сетевой конфигурации mvp (`mvp_network_security_config.xml:14`). Без `apps/android-next/src/debug/google-services.json` на VPS юнит-гейты модуля приложения не запускаются — от этого заблокированы две задачи пачек. *(Р-mvp candidate-rig, Р-mvp arena-completion L11)*
+**DEC-25 — риг: CAP-20 и вариант `mvpb`.** У `mvpb` нет guard'а (`apps/android-next/build.gradle.kts:115-120`); LAN-домен остался в сетевой конфигурации mvp (`mvp_network_security_config.xml:14`). *(Р-mvp candidate-rig, Р-mvp arena-completion L11)*
 
 **DEC-26 — соревнования: F10, L12, F9, статус 5.13 и 4.20.** Код фикс-пака внесён, полный жизненный цикл на риге не PASS (`docs/agents/evidence/2026-10-27-e5-retro-fixpack/README.md:36-60`); решения F10/L12/F9 не записаны. *(Р-mvp competitions)*
 
