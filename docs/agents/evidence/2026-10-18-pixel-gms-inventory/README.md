@@ -22,7 +22,7 @@ printed on the VPS — no project copies were stored on the Mac (owner rule).
   re-run remains a separate rig story — this supplement does not claim it.
 - GMS: com.google.android.gms 26.39.33 (260400-995470952), GSF 17, Play Store
   com.android.vending 53.5.48-34; 9 google accounts registered on the device, incl.
-  oleg12794@gmail.com and tpovdevelopers@gmail.com
+  ol***@gmail.com and tp***@gmail.com
 - consequence: Play Integrity App Check and Play Billing are physically reachable on this
   device; concrete SKUs / money prices / license-tester configuration remain the owner's
   external input (story 7.1 stays blocked on Play Console data, not on the device).

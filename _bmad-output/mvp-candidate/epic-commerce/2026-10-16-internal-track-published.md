@@ -10,7 +10,7 @@
    consumer-rules.pro для всех Android-модулей, SDK 36 lift (перенос из
    chore/targetsdk-36-next), dex-merge куча 6GB.
 3. Декларации заполнены: финансовые функции — нет; здоровье — нет.
-4. Тестеры: oleg12794@gmail.com (License testers, авто) + SchoolQuiz3.0 (5, включая
+4. Тестеры: ol***@gmail.com (License testers, авто) + SchoolQuiz3.0 (5, включая
    oodipsorpa — добавлен владельцем 16.10); License testing для SchoolQuiz3.0 ВКЛЮЧЁН.
 5. SA-ключ ротирован (после утечки в публичный git): старые 0d54a7e117/db501e845
    ОТЗВАНЫ, действующий d6fcf09c в /etc/tpov (0600); pubsub.publisher выдан; RTDN

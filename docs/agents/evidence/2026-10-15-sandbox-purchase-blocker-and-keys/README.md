@@ -17,7 +17,7 @@ Console + opt-in тестером. Всё до этого барьера про�
 
 - Телефон: Pixel 10 Pro (blazer), Android 17, serial 56271FDCH00C5S, WiFi «Xiaomi», авиарежим+WiFi.
 - Приложение: com.tpov.schoolquiz 0.1.0 (debug, android-next), подпись SHA-1 `781f0052522e2a83904fb3a527c937964da4a11b`.
-- Тестер: oleg12794@gmail.com (на устройстве, подтверждён dumpsys account).
+- Тестер: ol***@gmail.com (на устройстве, подтверждён dumpsys account).
 - Play Store и GMS: установлены (preflight ok).
 - uid приложения: `aovqcJfVuVNeGlbuPbwNXxY2R9n1` (anonymous) — сохранился на всю сессию.
 
@@ -35,7 +35,7 @@ audit/currency_ledger — пусто. Файл: `evidence/baseline-slice.txt`.
 - `firebase-adminsdk-h5hhr` (файл в .local/history/broken-mac/...) даёт
   `invalid_grant: Invalid JWT Signature` (работал 12.10). Запись: `evidence/sa-key-revoked.txt`.
 - Срезы ведены `sandbox-verify-rest.js` (REST Firestore, access-токен из refresh-токена
-  firebase-cli oleg12794@gmail.com с Mac).
+  firebase-cli ol***@gmail.com с Mac).
 - Владельцу: перевыпустить SA-ключ; путь из .claude/PROJECT-CONTEXT.md (/home/tpov/Downloads/...) не существует.
 
 ## Блокер 2: API-ключ приложения истёк → создан новый, пересобрано, переустановлено
@@ -109,7 +109,7 @@ audit/currency_ledger — пусто. Файл: `evidence/baseline-slice.txt`.
 ## Путь разблокировки (подготовлено, осталось от владельца)
 
 1. **Play Console → com.tpov.schoolquiz → Testing → Internal testing**: создать релиз из
-   android-next (AAB/APK), добавить oleg12794@gmail.com в тестеры трека, выдать opt-in-ссылку.
+   android-next (AAB/APK), добавить ol***@gmail.com в тестеры трека, выдать opt-in-ссылку.
    Загрузка требует подписи upload-ключом: `/etc/tpov/schoolquiz/signing/upload-release.jks`
    лежит (13.10), но пароль нигде не задокументирован, signingConfig в проекте не заведён —
    нужно от владельца: пароль jks (или сам подписанный артефакт).
@@ -139,7 +139,7 @@ audit/currency_ledger — пусто. Файл: `evidence/baseline-slice.txt`.
 keystore-файлов в истории git НЕТ (проверено `git log --all --diff-filter=A`). API-ключи
 в истории — только внутри клиентских google-services.json (mvp/mvpDevice/mvpArenaProof).
 
-Сделано через IAM/PubSub API (refresh-токен firebase-cli oleg12794@gmail.com):
+Сделано через IAM/PubSub API (refresh-токен firebase-cli ol***@gmail.com):
 
 1. **SA-ключ обновлён**: создан `d6fcf09c340e6d4dea426f7c9424bb16c1aee18f`
    (KEY_ALG_RSA_2048), файл `/etc/tpov/schoolquiz/sa-firebase-adminsdk-h5hhr-d6fcf09c340e.json`
@@ -166,6 +166,6 @@ keystore-файлов в истории git НЕТ (проверено `git log 
 
 Play Console → com.tpov.schoolquiz → Testing → Internal testing: релиз android-next
 (APK `apps/android-next/build/outputs/apk/debug/android-next-debug.apk` от 14.10 подписан
-действующим upload-ключом — подходит для загрузки), тестер oleg12794@gmail.com, opt-in-ссылка
+действующим upload-ключом — подходит для загрузки), тестер ol***@gmail.com, opt-in-ссылка
 https://play.google.com/apps/testing/com.tpov.schoolquiz. После «трек готов» агент прогоняет
 установку из Play и всю цепочку покупок сам.

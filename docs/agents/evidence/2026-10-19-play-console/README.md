@@ -1,6 +1,6 @@
 # Play Console inventory (story 7.1) — browser session as oleg12794 — 2026-10-19
 
-Access: oleg12794@gmail.com is already signed in in the ZCode in-app browser (second Google
+Access: ol***@gmail.com is already signed in in the ZCode in-app browser (second Google
 account alongside tpov4oleg@gmail.com); it has developer access to the **TPOV** developer
 account (id 6672082928150299984). No passwords were needed.
 
@@ -39,7 +39,7 @@ premium_30d — 1 active base plan + 1 offer. The store's Premium card can only 
 
 ## License testing (from the 16.10 shift, unchanged)
 
-oleg12794@gmail.com on the License testers list; Google Group SchoolQuiz3.0 (5 members);
+ol***@gmail.com on the License testers list; Google Group SchoolQuiz3.0 (5 members);
 License testing ENABLED; RTDN verified end-to-end; SA key rotated (d6fcf09c in /etc/tpov).
 
 ## Store health findings (outside 7.1 but recorded)

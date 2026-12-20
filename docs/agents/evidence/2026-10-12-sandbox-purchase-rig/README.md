@@ -69,7 +69,7 @@ gcloud pubsub topics publish play-rtdn --project=school-quiz-89336951 \
 
 ## Задача владельца (phone-HITL)
 
-Готово к запуску на телефоне (тестер `oleg12794@gmail.com`):
+Готово к запуску на телефоне (тестер `ol***@gmail.com`):
 
 - `scripts/devices/sandbox-purchase.sh <serial> [preflight|premium|gold|refund|verify|all]`
   — шаги прогона с паузами, скриншоты и текстовые дампы до/после;

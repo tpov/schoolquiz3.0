@@ -25,8 +25,8 @@ com.google.android.gsf     versionName=17
 
 ## play account on device
 google accounts registered: 9
-  account: oleg12794@gmail.com
-  account: tpovdevelopers@gmail.com
+  account: ol***@gmail.com
+  account: tp***@gmail.com
 
 ## room schema
 schema version of the build: see shared/core/persistence AppDatabase.kt of HEAD bf4b32a7 (previously v15 at candidate 1.2)

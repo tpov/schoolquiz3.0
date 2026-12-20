@@ -85,7 +85,7 @@ billing: com.android.billingclient:billing@@9.1.0   (logs/billing-logcat-extract
 <div class="card">
 <table>
 <tr><th>Шаг</th><th>Что делать</th><th>Ожидание на сервере (sandbox-verify.js)</th></tr>
-<tr><td><b>preflight</b></td><td>Play Store + GMS есть, аккаунт <span class="chip">oleg12794@gmail.com</span> (license tester), debug-APK установлен</td><td>uid из uid.sh</td></tr>
+<tr><td><b>preflight</b></td><td>Play Store + GMS есть, аккаунт <span class="chip">ol***@gmail.com</span> (license tester), debug-APK установлен</td><td>uid из uid.sh</td></tr>
 <tr><td><b>premium_30d</b></td><td>Premium → подписка с trial-3d в листе Play</td><td><span class="chip">premiumUntilMs ≈ now+3д</span> <span class="chip">premiumGrantId</span> <span class="chip">settlement premium_30d SETTLED</span> чек; acknowledge клиентский (9.1.0)</td></tr>
 <tr><td><b>RTDN-канал</b></td><td>На новую подписку с триалом событие может НЕ прийти. Проверка: Play Console → Monetization setup → <i>Send test notification</i>; или Cloud Shell: <span class="chip">gcloud pubsub topics publish play-rtdn --message=…base64…</span></td><td>запись в <span class="chip">purchase_notifications</span> kind=testNotification (uid не несёт — смотреть консолью)</td></tr>
 <tr><td><b>gold_pack_small</b></td><td>Small gold pack → покупка</td><td><span class="chip">gold = было+10</span> <span class="chip">settlement SETTLED</span> чек + строка в ledger</td></tr>
